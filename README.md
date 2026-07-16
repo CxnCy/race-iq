@@ -1,4 +1,4 @@
-# 🏎️ Race IQ
+# Race IQ
 
 **Motorsport Intelligence & Performance Analytics**
 
@@ -10,7 +10,7 @@ The Formula 1 module is the first implementation of Race IQ, with the platform d
 
 ---
 
-## 🏁 Features
+## Features
 
 ### Season
 
@@ -71,7 +71,7 @@ Analyse team performance across a Formula 1 season.
 - Recent team form
 - Race-by-race team performance
 
-### 🧠 Race IQ Intelligence Engine
+### Race IQ Intelligence Engine
 
 The Race IQ Intelligence Engine automatically generates contextual insights from calculated race data.
 
@@ -93,7 +93,7 @@ This ensures that generated insights remain grounded in the underlying Formula 1
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 Race IQ follows a simple analytics architecture:
 
@@ -119,7 +119,7 @@ Contains generated circuit silhouette images used by the Circuit dashboard.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Python
 - Streamlit
@@ -132,7 +132,7 @@ Development tooling also uses Matplotlib for generating circuit silhouette asset
 
 ---
 
-## 📊 Data
+## Data
 
 Race IQ uses FastF1 as its Formula 1 data source.
 
@@ -143,7 +143,8 @@ Caching is used to reduce repeated data loading and improve dashboard responsive
 Race IQ calculations and insights are derived from the race data available through FastF1. Availability may vary for future, incomplete, or historical events.
 
 ---
-
+## Try Race IQ
+git clone https://github.com/CxnCy/race-iq.git
 ## author
 
 CxnCy
